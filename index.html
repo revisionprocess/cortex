@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="CORTEX — a five-minute cognitive arcade game. Five abilities. One score.">
+  <title>CORTEX</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="app">
+    <section class="screen" id="scr-home" aria-label="Home"></section>
+    <section class="screen" id="scr-intro" aria-label="Category introduction"></section>
+    <section class="screen" id="scr-game" aria-label="Game"></section>
+    <section class="screen" id="scr-results" aria-label="Results"></section>
+    <section class="screen" id="scr-review" aria-label="Review"></section>
+    <section class="screen" id="scr-practice" aria-label="Practice"></section>
+    <section class="screen" id="scr-progress" aria-label="Progress"></section>
+    <section class="screen" id="scr-settings" aria-label="Settings"></section>
+  </main>
+  <div id="overlay" class="overlay" aria-live="assertive"></div>
+  <noscript><p style="padding:2rem">CORTEX needs JavaScript enabled to run.</p></noscript>
+
+  <!-- Core -->
+  <script src="js/core/util.js"></script>
+  <script src="js/core/engine.js"></script>
+  <!-- Data -->
+  <script src="js/data/verbal-bank.js"></script>
+  <!-- Microgames (one file per category; add new files here) -->
+  <script src="js/games/verbal.js"></script>
+  <script src="js/games/spatial.js"></script>
+  <script src="js/games/fluid.js"></script>
+  <script src="js/games/memory.js"></script>
+  <script src="js/games/speed.js"></script>
+  <!-- UI -->
+  <script src="js/ui/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
