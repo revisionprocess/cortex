@@ -1,0 +1,25 @@
+# Keeps the live site up to date: GitHub Pages publishes from the gh-pages
+# branch, so every push to main is mirrored onto gh-pages.
+name: Sync main to gh-pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-gh-pages
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Mirror main onto gh-pages
+        run: git push --force origin HEAD:refs/heads/gh-pages

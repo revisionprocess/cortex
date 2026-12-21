@@ -48,6 +48,8 @@ Add `?dur=8` to the URL to make each category last 8 seconds instead of 60, for 
 4. Under **Build and deployment**, set **Source** to **Deploy from a branch**, choose **main** and **/ (root)**, then click **Save**.
 5. After a minute the game is live at `https://<you>.github.io/cortex/`.
 
+**This repository:** the live site publishes from the `gh-pages` branch. The workflow in `.github/workflows/sync-pages.yml` copies `main` onto `gh-pages` after every push, so pushing to `main` updates the site within a couple of minutes.
+
 All paths are relative, so the game also works from a sub-folder or a custom domain. `.nojekyll` stops GitHub from running Jekyll on the files.
 
 **Tip for iPhone:** open the site in Safari, then choose **Share → Add to Home Screen** to play full-screen.
