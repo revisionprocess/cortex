@@ -1,4 +1,4 @@
-# CORTEX
+# Cortex
 
 **Five minutes. Five abilities. One score.**
 
